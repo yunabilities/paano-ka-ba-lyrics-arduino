@@ -1,0 +1,75 @@
+#include <LiquidCrystal_I2C.h>
+LiquidCrystal_I2C LCD(0x27, 16, 2);
+
+void setup() {
+  LCD.init();
+  LCD.backlight();
+}
+
+void loop() {
+  LCD.clear();
+  LCD.setCursor(3, 0);
+  LCD.print("ano, ganito");
+  delay(500);
+
+  LCD.setCursor(6, 1);
+  LCD.print("nalang ba?");
+  delay(700);
+
+  LCD.clear();
+  LCD.setCursor(4, 0);
+  LCD.print("laging");
+  delay(600);
+
+  LCD.setCursor(5, 1);
+  LCD.print("nakakalito");
+  delay(600);
+
+  LCD.clear();
+  LCD.setCursor(5, 1);
+  LCD.print("ang amba");
+  delay(500);
+
+  LCD.clear();
+  LCD.setCursor(1, 1);
+  LCD.print("hindi");
+  delay(500);
+
+  LCD.clear();
+  LCD.setCursor(6, 0);
+  LCD.print("malaman");
+  delay(500);
+
+  LCD.setCursor(5, 1);
+  LCD.print("ang gusto");
+  delay(400);
+
+  LCD.clear();
+  LCD.setCursor(5, 1);
+  LCD.print("mo na");
+  delay(400);
+
+  LCD.setCursor(4, 1);
+  LCD.print("palabasin");
+  delay(600);
+
+  LCD.clear();
+  LCD.setCursor(3, 1);
+  LCD.print("lagi na");
+  delay(500);
+
+  LCD.clear();
+  LCD.setCursor(5, 1);
+  LCD.print("nalang");
+  delay(500);
+
+  LCD.clear();
+  LCD.setCursor(3, 0);
+  LCD.print("naiiwan");
+  delay(500);
+
+  LCD.setCursor(1, 1);
+  LCD.print("na nagtataka");
+  delay(2000);
+
+; }
